@@ -1,0 +1,8 @@
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.1
+lightgbm==4.3.0
+pyarrow==15.0.0
+fastapi==0.110.0
+uvicorn==0.28.0
+pytest==8.1.1
